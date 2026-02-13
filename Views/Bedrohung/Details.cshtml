@@ -1,0 +1,52 @@
+@model WeltRettung.Models.Bedrohung
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+<style>
+    dl{
+        background: rgba(51, 170, 51, .4);
+    }
+</style>
+<div>
+    <h4>Bedrohung</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Bedrohungsname)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Bedrohungsname)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.BedrohungReal)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.BedrohungReal)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Bedrohungsgrad)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Bedrohungsgrad)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Aggressor)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Aggressor.Id)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Held)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Held.Id)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
